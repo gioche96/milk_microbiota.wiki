@@ -1,8 +1,21 @@
-### WELCOME TO THE WIKI: here you can find any information in detail, starting from a full version of the README file
 ***
-# Repository for microbiota analysis 🦠
-The following repository contains all pipelines and scripts I used to analyse milk microbiota composition in sheep and goat breeds. DNA was first extracted from individual milk samples; regions V3-V4 of 16S were amplified using a specific PCR-based technique and the amplicons were sequenced through Illumina NovaSeq.
 
+### WELCOME TO THE WIKI: here you can find any information in detail, starting from a full version of the README file
+<p align="right">
+<sub>Support and development: @filippob<sub>
+</p>
+
+***
+
+# Repository for microbiota analysis 🦠
+The following repository contains all pipelines and scripts I used to analyse *milk microbiota composition* in sheep and goat breeds. DNA was first extracted from individual milk samples; regions **V3-V4 of 16S** were amplified using a specific PCR-based technique and the amplicons were sequenced through Illumina NovaSeq.
+</p>
+
+**NovaSeq** is the NGS technique used for sequencing these samples. It generates a larger number of reads than MiSeq (~1.000.000 vs ~100.000), due to its greater *depth*. The main practical difference between the two methods is the *flow-cell*: the high-density *flow-cell* of NovaSeq increases the data output and the speed of analysis. In addition, the presence of predefined binding points for the target DNA allows a better accuracy in identifying different spots; in fact, when a DNA fragment binds to the flow-cell, it is recognized on the basis of the first 25 bps, which usually correspond to the primers, and a non-specific binding could lead to two different spots being considered the same. The derived reads are paired-ends type.
+</p>
+
+> <sub>Reference: Singer G. A. C., Fahner N. A., Barnes J. G., McCarthy A. and Hajibabaei M. (2019). Comprehensive biodiversity analysis via ultra-deep patterned flow cell technology: a case study of eDNA metabarcoding seawater. Scientific Reports 9(5991). doi: https://doi.org/10.1038/s41598-019-42455-9 
+<br>
 
 ## Required software
 **FastQC**: it is software primarily used to provide quality control on raw sequence data coming from high-throughput sequencing pipelines. It works on _.fastq.gz_ files, generating a _.zip_ and a _.html_ (online report) files for each sample.
@@ -24,11 +37,9 @@ The following repository contains all pipelines and scripts I used to analyse mi
 > [...]
 > MICCA: MICrobial Community Analysis
 > documentation: https://micca.readthedocs.io/en/latest/ container from: https://hub.docker.com/r/compmetagen/micca/
-> singularity pull docker://compmetagen/micca
+> singularity pull docker://compmetagen/micca ##################################### L’importanza di avere dei Containers è quella di poter installare temporaneamente dei software e di poterli utilizzare senza doverli installare nel proprio device (ex: CONDA, SINGULARITY). #####################################
 
-
-
-
+<br>
 
 ## Workflow
 _1.quality_check.sh_  =  Quality check of the raw sequences (see _0.fastqc.sh_ and _0.multiqc.py_ for independent use).
@@ -38,4 +49,4 @@ _2.rename_and_count.sh_  =  Changing raw sample names to new names with a predef
 _3.remove_primers.sh_  =  Removing primers and adapters from raw sequences. 
 
 
-<sub>Support and development: @filippob<sub>
+
