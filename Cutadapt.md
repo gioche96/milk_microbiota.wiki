@@ -832,7 +832,12 @@ length  count   expect  max.err error counts
 ...
 We can see that no matches longer than 12 have zero errors. In this case, it indicates that the 13th base of the given adapter sequence is incorrect.
 
+<br>
 
+- [X] NovaSeq vs MiSeq  
+- [ ] Demultiplexing: associare le sequenze con stesso barcode ad un unico campione  
+- [ ] Cutadapt report e trimming (con screenshot)  
+- [ ] Trimming paired ends  
 
 
 
