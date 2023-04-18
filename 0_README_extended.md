@@ -1,12 +1,3 @@
-***
-
-### WELCOME TO THE WIKI: here you can find any information in detail, starting from a full version of the README file
-<p align="right">
-<sub>Support and development: @filippob<sub>
-</p>
-
-***
-
 # Repository for microbiota analysis 🦠
 The following repository contains all pipelines and scripts I used to analyse *milk microbiota composition* in sheep and goat breeds. DNA was first extracted from individual milk samples; regions **V3-V4 of 16S** were amplified using a specific PCR-based technique and the amplicons were sequenced through Illumina NovaSeq.
 </p>
