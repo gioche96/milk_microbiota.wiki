@@ -5,9 +5,17 @@ The following repository contains all pipelines and scripts I used to analyse *m
 **NovaSeq** is the NGS technique used for sequencing these samples. It generates a larger number of reads than MiSeq (~1.000.000 vs ~100.000), due to its greater *depth*. The main practical difference between the two methods is the *flow-cell*: the high-density *flow-cell* of NovaSeq increases the data output and the speed of analysis. In addition, the presence of predefined binding points for the target DNA allows a better accuracy in identifying different spots; in fact, when a DNA fragment binds to the flow-cell, it is recognized on the basis of the first 25 bps, which usually correspond to the primers, and a non-specific binding could lead to two different spots being considered the same. The derived reads are paired-ends type; it means that the reading starts at one read, finishes this direction at the specified read length, and then starts another round of reading from the opposite end of the fragment, obtaining a fragment of both ends and generating high-quality, alignable sequence data.
 </p>
 
-
 > <sub>Reference: Singer G. A. C., Fahner N. A., Barnes J. G., McCarthy A. and Hajibabaei M. (2019). Comprehensive biodiversity analysis via ultra-deep patterned flow cell technology: a case study of eDNA metabarcoding seawater. Scientific Reports 9(5991). doi: https://doi.org/10.1038/s41598-019-42455-9 
-<br>
+
+The **FastQ** data are usually sent as *.fastq.gz* files, with a forward (R1) and a reverse (R2) reads. The following [Figure 1](#figure-1) describes the structure of a file: the first line contains the read name and some other additional information, the second is the sequence (for this type of analysis we expected around 250 base pairs of length), the fourth line is the base quality.
+
+<p align="center">
+<a name="figure-1"></a> <img src="https://user-images.githubusercontent.com/129050252/234507622-b5f9a608-ef08-4345-9608-d4a646b40abd.png">
+<p align="center">
+Figure 1. FastQ file structure
+</p>
+
+
 
 ## Required software
 **FastQC**: it is software primarily used to provide quality control on raw sequence data coming from high-throughput sequencing pipelines. It works on _.fastq.gz_ files, generating a _.zip_ and a _.html_ (online report) files for each sample.
