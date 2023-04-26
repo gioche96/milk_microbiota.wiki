@@ -44,11 +44,11 @@ The **FastQ** data are usually sent as *.fastq.gz* files, with a forward (R1) an
 <br>
 
 ## Workflow
-_1.quality_check.sh_  =  Quality check of the raw sequences (see _0.fastqc.sh_ and _0.multiqc.py_ for independent use).
+[_1.quality_check.sh_](https://github.com/gioche96/milk_microbiota/blob/main/1.quality_check.sh)  =  Quality check of the raw sequences (see [_0.fastqc.sh_](https://github.com/gioche96/milk_microbiota/blob/main/0.fastqc.sh) and [_0.multiqc.py_](https://github.com/gioche96/milk_microbiota/blob/main/0.multiqc.py) for independent use).
 
-_2.rename_and_count.sh_  =  Changing raw sample names to new names with a predefined format. Reads for each sample are also counted. 
+[_2.rename_and_count.sh_](https://github.com/gioche96/milk_microbiota/blob/main/2.rename_and_count.sh)  =  Changing raw sample names to new names with a predefined format. Reads for each sample are also counted. 
 
-_3.remove_primers.sh_  =  Removing primers and adapters from raw sequences. 
+[_3.remove_primers.sh_]()  =  Removing primers and adapters from raw sequences. 
 
 
 
