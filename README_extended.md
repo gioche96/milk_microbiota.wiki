@@ -10,12 +10,12 @@ The following repository contains all pipelines and scripts I used to analyse *m
 The **FastQ** data are usually sent as *.fastq.gz* files, with a forward (R1) and a reverse (R2) reads. The following [Figure 1](#figure-1) describes the structure of a file: the first line contains the read name and some other additional information, the second is the sequence (for this type of analysis we expected around 250 base pairs of length), the fourth line is the base quality.
 
 <p align="center">
-<a name="figure-1"></a> <img src="https://user-images.githubusercontent.com/129050252/234507622-b5f9a608-ef08-4345-9608-d4a646b40abd.png">
+<sub>Figure 1. FastQ file structure<sub>
 <p align="center">
-Figure 1. FastQ file structure
+<a name="figure-1"></a> <img src="https://user-images.githubusercontent.com/129050252/234507622-b5f9a608-ef08-4345-9608-d4a646b40abd.png">
 </p>
 
-
+<br>
 
 ## Required software
 **FastQC**: it is software primarily used to provide quality control on raw sequence data coming from high-throughput sequencing pipelines. It works on _.fastq.gz_ files, generating a _.zip_ and a _.html_ (online report) files for each sample.
