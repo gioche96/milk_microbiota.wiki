@@ -7,7 +7,7 @@
 
 ***
 
-- [x] Extended version of the [README](https://github.com/gioche96/milk_microbiota/wiki/0_README_extended) file:  
+- [x] Extended version of the [README](https://github.com/gioche96/milk_microbiota/wiki/README_extended) file:  
 &emsp; - Additional info on NovaSeq technique;  
 &emsp; - Support for software installation. <br>
 
