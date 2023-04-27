@@ -9,6 +9,7 @@
 
 - [x] Extended version of the [README](https://github.com/gioche96/milk_microbiota/wiki/README_extended) file:  
 &emsp; - Additional info on NovaSeq technique;  
+&emsp; - FastQ file structure;  
 &emsp; - Support for software installation. <br>
 
 - [ ] [Quality Control](https://github.com/gioche96/milk_microbiota/wiki/Quality_control) on raw sequences:  
