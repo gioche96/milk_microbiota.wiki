@@ -31,7 +31,7 @@ The **FastQ** data are usually sent as *.fastq.gz* files, with a forward (R1) an
 > - [Documentation](https://multiqc.info/docs/)
 > - Container: _docker run -t -v pwd:pwd -w pwd \ ewels/multiqc ._
 
-**Cutadapt**: it finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from high-throughput sequencing reads. [![Cutadapt](https://img.shields.io/badge/cutadapt-v.-yellow)](https://cutadapt.readthedocs.io/en/stable/index.html)
+**Cutadapt**: it finds and removes adapter sequences, primers, poly-A tails and other types of unwanted sequence from high-throughput sequencing reads. [![Cutadapt](https://img.shields.io/badge/cutadapt-v2.3-yellow)](https://cutadapt.readthedocs.io/en/stable/index.html)
 > - [Official website and Documentation](https://cutadapt.readthedocs.io/en/stable/index.html)
 > - [GitHub](https://github.com/marcelm/cutadapt/)
 
