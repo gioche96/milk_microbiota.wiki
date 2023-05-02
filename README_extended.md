@@ -48,7 +48,7 @@ The **FastQ** data are usually sent as *.fastq.gz* files, with a forward (R1) an
 
 [_2.rename_and_count.sh_](https://github.com/gioche96/milk_microbiota/blob/main/2.rename_and_count.sh)  =  Changing raw sample names to new names with a predefined format. Reads for each sample are also counted. 
 
-[_3.remove_primers.sh_]()  =  Removing primers and adapters from raw sequences. 
+[_3.remove_primers.sh_](https://github.com/gioche96/milk_microbiota/blob/main/3.remove_primers.sh)  =  Removing primers and adapters from raw sequences. 
 
 
 
