@@ -840,6 +840,7 @@ We can see that no matches longer than 12 have zero errors. In this case, it ind
 - [ ] Trimming paired ends  
 
 
+![WhatsApp Image 2023-06-22 at 09 24 57](https://github.com/gioche96/milk_microbiota/assets/129050252/592bedc6-c02b-4568-8c3c-46e5c2e7abb7)
 
 
 
